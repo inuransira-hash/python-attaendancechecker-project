@@ -13,7 +13,7 @@ print("===== STUDENT ATTENDANCE CHECKER =====")
 
 # Get student details
 student_name = input("Enter student name: ")
-
+course = input("Enter the course name: ")
 # Get class details
 try:
     total_classes = int(input("Enter total classes held: "))
@@ -35,6 +35,7 @@ try:
         print("Student Name:", student_name)
         print("Total Classes:", total_classes)
         print("Classes Attended:", attended_classes)
+        print("Course name:", course)
         print("Attendance Percentage:", round(attendance_percentage, 2), "%")
 
         # Check exam eligibility
